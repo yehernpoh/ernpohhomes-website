@@ -1,461 +1,466 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ern Poh Homes | Real Estate Specialist</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        navy: {
-                            800: '#0f172a',
-                            900: '#0a0f1d',
-                        },
-                        gold: {
-                            400: '#f1c40f',
-                            500: '#d4af37',
-                            600: '#aa8c2c',
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            scroll-behavior: smooth;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ern Poh Real Estate | Greater Salt Lake Area</title>
+
+<meta name="description" content="Real Estate, Made Clear. Helping buyers and sellers throughout the Greater Salt Lake Area.">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+line-height:1.6;
+color:#222;
+}
+
+h1,h2,h3{
+font-family:Georgia, serif;
+}
+
+a{
+text-decoration:none;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#A98754;
+color:white;
+margin:10px;
+font-weight:bold;
+border-radius:4px;
+}
+
+.btn:hover{
+opacity:0.9;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),
+rgba(0,0,0,.55)),
+url('utah-hero.png');
+
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+max-width:800px;
+padding:20px;
+}
+
+.hero h1{
+font-size:70px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:25px;
+}
+
+.about{
+padding:100px 0;
+background:white;
+}
+
+.about-grid{
+display:grid;
+grid-template-columns:
+350px 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.section-title{
+font-size:48px;
+margin-bottom:25px;
+color:#1D2420;
+}
+
+.gold{
+color:#A98754;
+text-transform:uppercase;
+letter-spacing:2px;
+font-size:14px;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.communities{
+background:#F7F2EA;
+padding:100px 0;
+}
+
+.cards{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:8px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.valuation{
+padding:100px 0;
+background:white;
+}
+
+form{
+max-width:650px;
+margin:auto;
+}
+
+input{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:1px solid #ddd;
+}
+
+.submit{
+background:#1D2420;
+color:white;
+border:none;
+cursor:pointer;
+font-weight:bold;
+}
+
+.why{
+background:#1D2420;
+color:white;
+padding:100px 0;
+}
+
+.why ul{
+margin-top:30px;
+}
+
+.why li{
+margin-bottom:15px;
+}
+
+footer{
+background:#131915;
+color:#ddd;
+padding:40px 0;
+text-align:center;
+}
+
+footer p{
+margin-bottom:8px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+.about-grid{
+grid-template-columns:1fr;
+}
+
+.section-title{
+font-size:36px;
+}
+
+}
+
+</style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
 
-    <!-- Header Navigation -->
-    <header class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur-md text-white shadow-lg transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                <!-- Logo -->
-                <div class="flex items-center space-x-3">
-                    <div class="w-10 h-10 rounded-lg bg-gold-500 flex items-center justify-center text-navy-900 text-xl font-bold">
-                        EP
-                    </div>
-                    <div>
-                        <span class="text-xl font-bold tracking-tight text-white block leading-tight">ERN POH</span>
-                        <span class="text-xs text-gold-500 tracking-wider uppercase font-semibold">Real Estate Specialist</span>
-                    </div>
-                </div>
+<body>
 
-                <!-- Desktop Menu -->
-                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
-                    <a href="#about" class="text-slate-300 hover:text-gold-500 transition-colors">About</a>
-                    <a href="#services" class="text-slate-300 hover:text-gold-500 transition-colors">Services</a>
-                    <a href="#calculator" class="text-slate-300 hover:text-gold-500 transition-colors">Mortgage Calculator</a>
-                    <a href="#areas" class="text-slate-300 hover:text-gold-500 transition-colors">Local Areas</a>
-                    <a href="#contact" class="px-5 py-2.5 bg-gold-500 hover:bg-gold-600 text-navy-900 font-semibold rounded-lg shadow-md transition-all">Schedule Consultation</a>
-                </nav>
+<section class="hero">
 
-                <!-- Mobile Menu Button -->
-                <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white focus:outline-none p-2">
-                        <i class="fa-solid fa-bars text-2xl"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
+<div class="hero-content">
 
-        <!-- Mobile Menu Dropdown -->
-        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-t border-slate-800 px-4 pt-4 pb-6 space-y-3">
-            <a href="#about" class="block text-slate-300 hover:text-gold-500 font-medium py-2">About</a>
-            <a href="#services" class="block text-slate-300 hover:text-gold-500 font-medium py-2">Services</a>
-            <a href="#calculator" class="block text-slate-300 hover:text-gold-500 font-medium py-2">Mortgage Calculator</a>
-            <a href="#areas" class="block text-slate-300 hover:text-gold-500 font-medium py-2">Local Areas</a>
-            <a href="#contact" class="block text-center mt-2 px-5 py-3 bg-gold-500 hover:bg-gold-600 text-navy-900 font-semibold rounded-lg shadow-md">Schedule Consultation</a>
-        </div>
-    </header>
+<p class="gold" style="color:#D4B27A;">
+Greater Salt Lake Area Real Estate
+</p>
 
-    <!-- Hero Section -->
-    <section class="relative bg-navy-900 text-white py-24 lg:py-32 overflow-hidden">
-        <div class="absolute inset-0 opacity-20 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1920&q=80');"></div>
-        <div class="absolute inset-0 bg-gradient-to-r from-navy-900 via-navy-900/90 to-transparent"></div>
-        
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-2xl">
-                <span class="inline-block px-3 py-1 bg-gold-500/20 text-gold-400 rounded-full text-sm font-semibold tracking-wide uppercase mb-4 border border-gold-500/30">
-                    Serving the Greater Salt Lake Area
-                </span>
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
-                    Your Trusted Guide in Utah Real Estate
-                </h1>
-                <p class="text-lg text-slate-300 mb-8 leading-relaxed">
-                    Dedicated to providing personalized representation, expert market insight, and seamless transactions whether you're buying your dream home or selling for top dollar.
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4">
-                    <a href="#contact" class="px-8 py-4 bg-gold-500 hover:bg-gold-600 text-navy-900 font-bold rounded-lg shadow-lg text-center transition-all">
-                        Book Free Consultation
-                    </a>
-                    <a href="#calculator" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white font-medium rounded-lg shadow-lg border border-slate-700 text-center transition-all">
-                        Calculate Mortgage
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+<h1>Real Estate, Made Clear.</h1>
 
-    <!-- About Section -->
-    <section id="about" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div class="relative">
-                    <div class="w-full h-[450px] bg-slate-200 rounded-2xl overflow-hidden shadow-xl relative">
-                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80" alt="Ern Poh" class="w-full h-full object-cover">
-                    </div>
-                    <div class="absolute -bottom-6 -right-6 bg-gold-500 text-navy-900 p-6 rounded-2xl shadow-lg hidden sm:block max-w-xs">
-                        <p class="font-bold text-lg">Personalized Service</p>
-                        <p class="text-sm font-medium opacity-90 mt-1">Direct communication & dedicated support from start to finish.</p>
-                    </div>
-                </div>
+<p>
+Helping buyers, sellers, and relocating families
+make confident real estate decisions throughout
+the Greater Salt Lake Area.
+</p>
 
-                <div>
-                    <h2 class="text-3xl font-bold text-navy-900 mb-4">Hi, I'm Ern Poh</h2>
-                    <p class="text-gold-600 font-semibold text-lg mb-6">Serving the Greater Salt Lake Area</p>
-                    <p class="text-slate-600 mb-4 leading-relaxed">
-                        Navigating the real estate market can be complex, but with the right guidance, it becomes an exciting milestone. As a real estate specialist serving the Greater Salt Lake Area, my mission is to deliver exceptional service built on integrity, transparency, and deep market knowledge.
-                    </p>
-                    <p class="text-slate-600 mb-8 leading-relaxed">
-                        Whether you are a first-time homebuyer searching for the perfect neighborhood, an investor expanding your portfolio, or a homeowner looking to maximize value upon sale, I offer tailored solutions customized to your specific real estate goals.
-                    </p>
-                    
-                    <div class="space-y-4">
-                        <div class="flex items-start space-x-3">
-                            <div class="mt-1 text-gold-500"><i class="fa-solid fa-circle-check text-xl"></i></div>
-                            <div>
-                                <h4 class="font-semibold text-slate-800">In-Depth Local Knowledge</h4>
-                                <p class="text-slate-600 text-sm">Comprehensive understanding of Salt Lake County neighborhoods, pricing trends, and market dynamics.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start space-x-3">
-                            <div class="mt-1 text-gold-500"><i class="fa-solid fa-circle-check text-xl"></i></div>
-                            <div>
-                                <h4 class="font-semibold text-slate-800">Client-First Approach</h4>
-                                <p class="text-slate-600 text-sm">Your goals are the priority. Clear communication and honest advice every step of the way.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<a href="#valuation" class="btn">
+What's My Home Worth?
+</a>
 
-    <!-- Services Section -->
-    <section id="services" class="py-20 bg-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl font-bold text-navy-900">Real Estate Services</h2>
-                <p class="text-slate-600 mt-4">Comprehensive representation designed to make your home buying or selling experience seamless and successful.</p>
-            </div>
+<a href="#communities" class="btn">
+Explore Communities
+</a>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Buyer Representation -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
-                    <div class="w-14 h-14 bg-navy-900/5 text-navy-900 rounded-xl flex items-center justify-center text-2xl mb-6">
-                        <i class="fa-solid fa-house-chimney"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-navy-900 mb-3">Buyer Representation</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                        From finding off-market opportunities to negotiating the best price and navigating inspections, I ensure you make informed home choices.
-                    </p>
-                    <ul class="text-sm text-slate-600 space-y-2">
-                        <li><i class="fa-solid fa-angle-right text-gold-500 mr-2"></i>Custom property searches</li>
-                        <li><i class="fa-solid fa-angle-right text-gold-500 mr-2"></i>Neighborhood evaluations</li>
-                        <li><i class="fa-solid fa-angle-right text-gold-500 mr-2"></i>Offer & contract negotiation</li>
-                    </ul>
-                </div>
+</div>
 
-                <!-- Seller Representation -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
-                    <div class="w-14 h-14 bg-navy-900/5 text-navy-900 rounded-xl flex items-center justify-center text-2xl mb-6">
-                        <i class="fa-solid fa-chart-line font-bold"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-navy-900 mb-3">Seller Representation</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                        Maximize your home's equity with strategic pricing, professional marketing, staging recommendations, and skilled contract execution.
-                    </p>
-                    <ul class="text-sm text-slate-600 space-y-2">
-                        <li><i class="fa-solid fa-angle-right text-gold-500 mr-2"></i>Free Comparative Market Analysis</li>
-                        <li><i class="fa-solid fa-angle-right text-gold-500 mr-2"></i>Digital & social media marketing</li>
-                        <li><i class="fa-solid fa-angle-right text-gold-500 mr-2"></i>Closing coordination</li>
-                    </ul>
-                </div>
+</section>
 
-                <!-- Relocation & Advisory -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
-                    <div class="w-14 h-14 bg-navy-900/5 text-navy-900 rounded-xl flex items-center justify-center text-2xl mb-6">
-                        <i class="fa-solid fa-map-location-dot"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-navy-900 mb-3">Relocation & Advisory</h3>
-                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                        Moving to Utah or relocating within the Salt Lake valley? Get tailored neighborhood guidance, school info, and community insights.
-                    </p>
-                    <ul class="text-sm text-slate-600 space-y-2">
-                        <li><i class="fa-solid fa-angle-right text-gold-500 mr-2"></i>Local market consultation</li>
-                        <li><i class="fa-solid fa-angle-right text-gold-500 mr-2"></i>School & community data</li>
-                        <li><i class="fa-solid fa-angle-right text-gold-500 mr-2"></i>Vendor recommendations</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="about">
 
-    <!-- Mortgage Calculator Section -->
-    <section id="calculator" class="py-20 bg-white">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold text-navy-900">Mortgage Estimator</h2>
-                <p class="text-slate-600 mt-2">Estimate your monthly home payment easily.</p>
-            </div>
+<div class="container">
 
-            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <!-- Inputs -->
-                    <div class="space-y-6">
-                        <div>
-                            <label class="block text-sm font-semibold text-slate-700 mb-2">Home Price ($)</label>
-                            <input type="number" id="calc-price" value="550000" step="10000" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold-500 focus:outline-none">
-                        </div>
+<div class="about-grid">
 
-                        <div>
-                            <label class="block text-sm font-semibold text-slate-700 mb-2">Down Payment ($)</label>
-                            <input type="number" id="calc-down" value="110000" step="5000" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold-500 focus:outline-none">
-                        </div>
+<div>
+<img src="ern-headshot.jpg" alt="Ern Poh">
+</div>
 
-                        <div class="grid grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-2">Interest Rate (%)</label>
-                                <input type="number" id="calc-rate" value="6.5" step="0.1" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold-500 focus:outline-none">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-2">Loan Term (Years)</label>
-                                <select id="calc-term" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold-500 focus:outline-none">
-                                    <option value="30">30 Years</option>
-                                    <option value="15">15 Years</option>
-                                    <option value="20">20 Years</option>
-                                </select>
-                            </div>
-                        </div>
-                    </div>
+<div>
 
-                    <!-- Output Box -->
-                    <div class="bg-navy-900 text-white p-8 rounded-xl flex flex-col justify-between">
-                        <div>
-                            <span class="text-xs uppercase font-semibold text-gold-400 tracking-wider">Estimated Monthly Payment</span>
-                            <div class="text-4xl sm:text-5xl font-extrabold text-white mt-2" id="calc-total">$2,781</div>
-                            <p class="text-xs text-slate-400 mt-2">*Includes estimated Principal & Interest only. Taxes, insurance, and HOA fees are extra.</p>
-                        </div>
+<p class="gold">Meet Ern Poh</p>
 
-                        <div class="border-t border-slate-800 pt-6 mt-6 space-y-3 text-sm">
-                            <div class="flex justify-between text-slate-300">
-                                <span>Loan Amount:</span>
-                                <span id="calc-loan-amount" class="font-semibold text-white">$440,000</span>
-                            </div>
-                            <div class="flex justify-between text-slate-300">
-                                <span>Down Payment (%):</span>
-                                <span id="calc-down-percent" class="font-semibold text-white">20%</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<h2 class="section-title">
+A Data-Driven Approach to Real Estate
+</h2>
 
-    <!-- Local Areas Section -->
-    <section id="areas" class="py-20 bg-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <h2 class="text-3xl font-bold text-navy-900">Serving the Greater Salt Lake Area</h2>
-                <p class="text-slate-600 mt-2">Specializing in top communities across the region.</p>
-            </div>
+<p>
+As a real estate professional and Staff Industrial Engineer,
+Ern brings analytical insight, clear communication,
+and strategic thinking to every transaction.
+</p>
 
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
-                <div class="bg-white p-6 rounded-xl border border-slate-200 text-center hover:border-gold-500 transition-colors">
-                    <i class="fa-solid fa-location-dot text-gold-500 text-2xl mb-3"></i>
-                    <h3 class="font-bold text-navy-900">Salt Lake City</h3>
-                    <p class="text-xs text-slate-500 mt-1">Downtown, Sugar House & Avenues</p>
-                </div>
-                <div class="bg-white p-6 rounded-xl border border-slate-200 text-center hover:border-gold-500 transition-colors">
-                    <i class="fa-solid fa-location-dot text-gold-500 text-2xl mb-3"></i>
-                    <h3 class="font-bold text-navy-900">Murray</h3>
-                    <p class="text-xs text-slate-500 mt-1">Central Valley & Suburban Communities</p>
-                </div>
-                <div class="bg-white p-6 rounded-xl border border-slate-200 text-center hover:border-gold-500 transition-colors">
-                    <i class="fa-solid fa-location-dot text-gold-500 text-2xl mb-3"></i>
-                    <h3 class="font-bold text-navy-900">Sandy & Draper</h3>
-                    <p class="text-xs text-slate-500 mt-1">Southeast Valley & Foothills</p>
-                </div>
-                <div class="bg-white p-6 rounded-xl border border-slate-200 text-center hover:border-gold-500 transition-colors">
-                    <i class="fa-solid fa-location-dot text-gold-500 text-2xl mb-3"></i>
-                    <h3 class="font-bold text-navy-900">West Jordan & South Jordan</h3>
-                    <p class="text-xs text-slate-500 mt-1">Daybreak & Growing Suburbs</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<br>
 
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <!-- Info -->
-                <div>
-                    <span class="text-gold-600 font-semibold text-sm tracking-wider uppercase">Get In Touch</span>
-                    <h2 class="text-3xl font-bold text-navy-900 mt-2 mb-6">Let's Discuss Your Real Estate Goals</h2>
-                    <p class="text-slate-600 mb-8 leading-relaxed">
-                        Ready to take the next step or have questions about buying or selling in the Greater Salt Lake Area? Fill out the form, and I will get back to you promptly.
-                    </p>
+<p>
+Whether you're buying your first home,
+relocating to Utah, upgrading,
+or preparing to sell,
+you'll receive personalized guidance
+every step of the way.
+</p>
 
-                    <div class="space-y-6">
-                        <div class="flex items-center space-x-4">
-                            <div class="w-12 h-12 bg-navy-900 text-gold-500 rounded-xl flex items-center justify-center text-xl">
-                                <i class="fa-solid fa-envelope"></i>
-                            </div>
-                            <div>
-                                <span class="text-xs text-slate-500 block">Email Direct</span>
-                                <a href="mailto:ErnPoh.Homes@gmail.com" class="font-semibold text-navy-900 hover:text-gold-600">ErnPoh.Homes@gmail.com</a>
-                            </div>
-                        </div>
+<br>
 
-                        <div class="flex items-center space-x-4">
-                            <div class="w-12 h-12 bg-navy-900 text-gold-500 rounded-xl flex items-center justify-center text-xl">
-                                <i class="fa-solid fa-globe"></i>
-                            </div>
-                            <div>
-                                <span class="text-xs text-slate-500 block">Website</span>
-                                <span class="font-semibold text-navy-900">ErnPohHomes.com</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+<p>
+<strong>Brokerage:</strong>
+Stokes & Company Real Estate Services
+</p>
 
-                <!-- Consultation Form -->
-                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 shadow-sm">
-                    <form action="https://formspree.io/f/ErnPoh.Homes@gmail.com" method="POST" class="space-y-5">
-                        <div>
-                            <label class="block text-sm font-semibold text-slate-700 mb-1">Your Name *</label>
-                            <input type="text" name="name" required placeholder="John Doe" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold-500 focus:outline-none">
-                        </div>
+<p>
+<strong>License:</strong>
+14203824-SA00
+</p>
 
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-1">Email Address *</label>
-                                <input type="email" name="email" required placeholder="john@example.com" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold-500 focus:outline-none">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-1">Phone Number</label>
-                                <input type="tel" name="phone" placeholder="(801) 000-0000" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold-500 focus:outline-none">
-                            </div>
-                        </div>
+<p>
+<strong>Phone:</strong>
+(734) 502-0442
+</p>
 
-                        <div>
-                            <label class="block text-sm font-semibold text-slate-700 mb-1">I am looking to...</label>
-                            <select name="intent" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold-500 focus:outline-none">
-                                <option value="buy">Buy a home</option>
-                                <option value="sell">Sell my home</option>
-                                <option value="both">Both Buy & Sell</option>
-                                <option value="general">General Inquiry</option>
-                            </select>
-                        </div>
+<p>
+<strong>Email:</strong>
+ErnPoh.Homes@gmail.com
+</p>
 
-                        <div>
-                            <label class="block text-sm font-semibold text-slate-700 mb-1">Message / Details</label>
-                            <textarea name="message" rows="4" placeholder="Tell me a bit about what you are looking for..." class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-gold-500 focus:outline-none"></textarea>
-                        </div>
+</div>
 
-                        <button type="submit" class="w-full py-4 bg-navy-900 hover:bg-slate-800 text-gold-500 font-bold rounded-lg shadow-md transition-all flex items-center justify-center space-x-2">
-                            <span>Send Consultation Request</span>
-                            <i class="fa-solid fa-paper-plane text-sm"></i>
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
+</div>
 
-    <!-- Footer -->
-    <footer class="bg-navy-900 text-slate-400 py-12 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <div>
-                <p class="font-bold text-white text-lg">Ern Poh Homes</p>
-                <p class="text-xs text-slate-500">Serving the Greater Salt Lake Area</p>
-            </div>
-            <div class="text-xs text-center md:text-right text-slate-500">
-                <p>&copy; 2026 Ern Poh Homes. All rights reserved.</p>
-                <p class="mt-1">Equal Housing Opportunity</p>
-            </div>
-        </div>
-    </footer>
+</div>
 
-    <!-- Interactive Scripts -->
-    <script>
-        // Mobile Menu Toggle
-        const menuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
+</section>
 
-        menuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+<section class="communities" id="communities">
 
-        // Mortgage Calculator Logic
-        const priceInput = document.getElementById('calc-price');
-        const downInput = document.getElementById('calc-down');
-        const rateInput = document.getElementById('calc-rate');
-        const termInput = document.getElementById('calc-term');
+<div class="container">
 
-        const totalOutput = document.getElementById('calc-total');
-        const loanAmountOutput = document.getElementById('calc-loan-amount');
-        const downPercentOutput = document.getElementById('calc-down-percent');
+<p class="gold">Featured Areas</p>
 
-        function calculateMortgage() {
-            const price = parseFloat(priceInput.value) || 0;
-            const down = parseFloat(downInput.value) || 0;
-            const rate = parseFloat(rateInput.value) || 0;
-            const years = parseInt(termInput.value) || 30;
+<h2 class="section-title">
+Explore Greater Salt Lake
+</h2>
 
-            const principal = Math.max(0, price - down);
-            const monthlyRate = (rate / 100) / 12;
-            const totalPayments = years * 12;
+<div class="cards">
 
-            let monthlyPayment = 0;
-            if (monthlyRate > 0 && principal > 0) {
-                monthlyPayment = (principal * monthlyRate * Math.pow(1 + monthlyRate, totalPayments)) / (Math.pow(1 + monthlyRate, totalPayments) - 1);
-            } else if (principal > 0) {
-                monthlyPayment = principal / totalPayments;
-            }
+<div class="card">
+<h3>Salt Lake City</h3>
+<p>Community page coming soon.</p>
+</div>
 
-            const downPercent = price > 0 ? Math.round((down / price) * 100) : 0;
+<div class="card">
+<h3>Sandy</h3>
+<p>Community page coming soon.</p>
+</div>
 
-            totalOutput.innerText = '$' + Math.round(monthlyPayment).toLocaleString();
-            loanAmountOutput.innerText = '$' + Math.round(principal).toLocaleString();
-            downPercentOutput.innerText = downPercent + '%';
-        }
+<div class="card">
+<h3>Draper</h3>
+<p>Community page coming soon.</p>
+</div>
 
-        [priceInput, downInput, rateInput, termInput].forEach(input => {
-            input.addEventListener('input', calculateMortgage);
-            input.addEventListener('change', calculateMortgage);
-        });
+<div class="card">
+<h3>South Jordan</h3>
+<p>Community page coming soon.</p>
+</div>
 
-        // Initial Calc
-        calculateMortgage();
-    </script>
+<div class="card">
+<h3>Daybreak</h3>
+<p>Community page coming soon.</p>
+</div>
+
+<div class="card">
+<h3>Herriman</h3>
+<p>Community page coming soon.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="valuation" id="valuation">
+
+<div class="container">
+
+<p class="gold" style="text-align:center;">
+Home Valuation
+</p>
+
+<h2 class="section-title" style="text-align:center;">
+What's Your Home Worth?
+</h2>
+
+<p style="text-align:center; max-width:700px; margin:auto auto 40px;">
+Receive a complimentary personalized market valuation
+prepared by Ern Poh based on recent comparable sales,
+current market conditions,
+and neighborhood trends.
+</p>
+
+<form
+action="https://formsubmit.co/ErnPoh.Homes@gmail.com"
+method="POST">
+
+<input type="hidden" name="_subject"
+value="New Home Valuation Lead">
+
+<input type="hidden"
+name="_captcha"
+value="false">
+
+<input
+type="text"
+name="Property Address"
+placeholder="Property Address"
+required>
+
+<input
+type="text"
+name="Name"
+placeholder="Name"
+required>
+
+<input
+type="email"
+name="Email"
+placeholder="Email"
+required>
+
+<input
+type="tel"
+name="Phone"
+placeholder="Phone Number">
+
+<input
+class="submit"
+type="submit"
+value="Get My Home Value">
+
+</form>
+
+</div>
+
+</section>
+
+<section class="why">
+
+<div class="container">
+
+<p class="gold">
+Why Work With Ern
+</p>
+
+<h2 class="section-title" style="color:white;">
+A Clear, Strategic Process
+</h2>
+
+<ul>
+
+<li>Data-driven market analysis</li>
+
+<li>Responsive communication</li>
+
+<li>Strategic negotiations</li>
+
+<li>Local Salt Lake market expertise</li>
+
+<li>Personalized guidance from consultation to closing</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<p><strong>Ern Poh Real Estate</strong></p>
+
+<p>Stokes & Company Real Estate Services</p>
+
+<p>Utah License #14203824-SA00</p>
+
+<p>(734) 502-0442</p>
+
+<p>ErnPoh.Homes@gmail.com</p>
+
+<p>Equal Housing Opportunity</p>
+
+</div>
+
+</footer>
+
 </body>
 </html>
